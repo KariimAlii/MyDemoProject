@@ -11,4 +11,4 @@ jobs:
 
     steps:
       - name: Print A Welcome Message
-      - run: echo "Welcome to our first project using github actions"
+        run: echo "Welcome to our first project using github actions"
